@@ -1,4 +1,4 @@
-# Goal-Oriented Habit Tracker
+# Habit Tracker
 
 Full-stack MERN application for tracking habits, streaks, and goal contributions based on a weighted scoring model.
 

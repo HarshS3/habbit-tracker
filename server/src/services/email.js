@@ -44,14 +44,14 @@ export async function sendReminderEmail(userDoc) {
   if (!t) return;
   if (!userDoc.email) return;
 
-  const from = process.env.EMAIL_FROM || 'no-reply@goal-tracker';
+  const from = process.env.EMAIL_FROM || 'no-reply@habit-tracker';
 
   const mailOptions = {
     from,
     to: userDoc.email,
     subject: 'Daily habit reminder',
-    text: 'Time to log your habits for today in Goal Tracker.',
-    html: '<p>Time to log your habits for today in <strong>Goal Tracker</strong>.</p>',
+    text: 'Time to log your habits for today in Habit Tracker.',
+    html: '<p>Time to log your habits for today in <strong>Habit Tracker</strong>.</p>',
   };
 
   await t.sendMail(mailOptions);

@@ -62,7 +62,7 @@ export function DashboardPage() {
         if (Notification.permission === 'granted') {
           try {
             new Notification('Time to log your habits', {
-              body: "Open Goal Tracker and check off today's habits.",
+              body: "Open Habit Tracker and check off today's habits.",
             });
           } catch {}
         }

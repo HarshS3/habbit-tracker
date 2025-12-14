@@ -27,7 +27,7 @@ app.use('/api/logs', logRoutes);
 app.use('/api/analytics', analyticsRoutes);
 
 const PORT = process.env.PORT || 5000;
-const MONGO_URI = process.env.MONGO_URI || 'mongodb://localhost:27017/goal-tracker';
+const MONGO_URI = process.env.MONGO_URI || 'mongodb://localhost:27017/habit-tracker';
 
 async function start() {
   try {

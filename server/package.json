@@ -1,5 +1,5 @@
 {
-  "name": "goal-tracker-server",
+  "name": "habit-tracker-server",
   "version": "1.0.0",
   "main": "src/index.js",
   "type": "module",

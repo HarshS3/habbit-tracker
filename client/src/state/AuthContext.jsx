@@ -8,8 +8,8 @@ export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
 
   useEffect(() => {
-    const stored = window.localStorage.getItem('goal-tracker-token');
-    const userStored = window.localStorage.getItem('goal-tracker-user');
+    const stored = window.localStorage.getItem('habit-tracker-token');
+    const userStored = window.localStorage.getItem('habit-tracker-user');
     if (stored) setToken(stored);
     if (userStored) setUser(JSON.parse(userStored));
   }, []);
@@ -17,16 +17,16 @@ export function AuthProvider({ children }) {
   function saveAuth(nextToken, nextUser) {
     setToken(nextToken);
     setUser(nextUser);
-    if (nextToken) window.localStorage.setItem('goal-tracker-token', nextToken);
+    if (nextToken) window.localStorage.setItem('habit-tracker-token', nextToken);
     if (nextUser)
-      window.localStorage.setItem('goal-tracker-user', JSON.stringify(nextUser));
+      window.localStorage.setItem('habit-tracker-user', JSON.stringify(nextUser));
   }
 
   function logout() {
     setToken(null);
     setUser(null);
-    window.localStorage.removeItem('goal-tracker-token');
-    window.localStorage.removeItem('goal-tracker-user');
+    window.localStorage.removeItem('habit-tracker-token');
+    window.localStorage.removeItem('habit-tracker-user');
   }
 
   async function loginOrRegister(path, payload) {
